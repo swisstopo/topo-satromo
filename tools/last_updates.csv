@@ -2,3 +2,5 @@ Product,LastSceneDate,RunDate,Status
 NDVI-MAX,2024-02-15,2024-02-15,complete
 ch.swisstopo.swisseo_vhi_v100,2026-10-17,2026-10-17,complete
 ch.swisstopo.swisseo_s2-sr_v100,2026-10-17,2026-10-21T22:04,complete
+swisseo_ndvi_diff_v100,2026-09-30,2026-09-30,complete
+swisseo_ndvi_z_v100,2026-09-30,2026-09-30,complete
